@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><!-- InstanceBegin template="/Templates/RentAPet.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="UTF-8">
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Rent A Pet - Survey</title>
+<!-- InstanceEndEditable -->
+<link rel="stylesheet" href="mystyles.css">
+<link rel="stylesheet" media="print" href="print.css">
+<script src="myscripts.js"></script>
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+</head>
+<body onload="preloadImages()">
+	
+	<div id="container">
+		<header>
+			<h1 id="bannerheading"><img id="banner" src="Images/banner.jpg" alt="Rent A Pet banner" width="556" height="175"></h1>
+			
+			<a href="Home.html" onmouseover="swapSrc('logo', logo2);"
+			onmouseout="swapSrc('logo', logo1);">
+			
+			<img id="logo" src="Images/logo1.jpg" width="242" height="75" alt="Rent A Pet logo"></a>
+		</header>
+		<!-- InstanceBeginEditable name="PageContent" -->
+		<div id="content">
+		  <nav> <a href="Home.html">Home</a> <br>
+		    <br>
+		    <a href="AboutUs.html">About Us</a> <br>
+		    <br>
+		    <a href="Tributes.html">Tributes</a> <br>
+		    <br>
+		    <a href="Survey.html">Survey</a> <br>
+		    <br>
+		    <a href="Favorites.html">Favorites</a> </nav>
+		  <article>
+		    <h2>Survey</h2>
+			<form method="post" action="FormToEmail.php" name="RentAPet" target="_blank">
+				<fieldset id="customer-info" name="Group1">
+					<legend>Customer Information</legend>
+					<ul>
+						<li>
+							<label id="first-name-label" for="first-name-text">First Name</label>
+							<input name="first-name" type="text" id="first-name-text" size="30">
+						</li>
+						<li>
+							<label id="last-name-label" for="last-name-text">Last Name</label>
+							<input name="last-name" type="text" id="last-name-text" size="30">
+						</li>
+						<li>
+							<label id="email-name-label" for="email-name-text">Email&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+							<input name="email-name" type="text" id="email-name-text" size="30">
+						</li>
+					</ul>
+				</fieldset>
+				<fieldset id="pets-owned" name="Group1">
+					<legend>Pets Owned</legend>
+					<ul>
+						<li>
+							<label id="pets-owned-id">How many pets do you own?</label>
+							<select name="pets-owned" size="1">
+								<option value="1"> 1 </option>
+								<option value="2"> 2 </option>
+								<option value="3"> 3 </option>
+								<option value="4"> 4 </option>
+								<option value="5"> 5+</option>
+							</select>
+						</li>
+					</ul>
+				</fieldset>
+				<fieldset id="newsletter" name="Group1">
+					<legend>Have You Subscribed to Our Monthly Newsletter?</legend>
+					<ul>
+						<li><input type="radio" id="YesNL" name="newsletter" >Yes</li>
+						<li><input type="radio" id="NoNL" name="newsletter">No</li>
+					</ul>
+					<br>
+					<fieldset name="Group1">
+						<legend>If Yes, On a Scale of 1-5, How Would You Rate It?</legend>
+						<ul>
+							<li><input type="radio" id="Scale1" name="scale">1</li>
+							<li><input type="radio" id="Scale2" name="scale">2</li>
+							<li><input type="radio" id="Scale3" name="scale">3</li>
+							<li><input type="radio" id="Scale4" name="scale">4</li>
+							<li><input type="radio" id="Scale5" name="scale">5</li>
+						</ul>
+					</fieldset>
+				</fieldset>
+				<fieldset name="Group1">
+					<legend>Was the Site's Information Helpful About Rent-A-Pet?</legend>
+					<ul>
+						<li><input type="radio" id="helpful-yes" name="newsletter" >Yes</li>
+						<li><input type="radio" id="helpful-no" name="newsletter">No</li>	
+					</ul>		
+				</fieldset>
+				<fieldset name="Group1">
+					<legend>Is There Any More Information You'd Like us to Know?</legend>
+					<br>
+					<textarea name="text-area" cols="60" rows="6"></textarea>
+				</fieldset>
+				<br>
+				<div class="form-buttons">
+					<input name="submit-button" type="submit" value="Submit">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+					<input name="reset-button" type="reset" value="Reset">
+				</div>
+			</form>
+		  </article>
+	    </div>
+		<!-- InstanceEndEditable -->
+		<footer>
+		  <h3>This web site has been created solely for educational purposes.</h3>
+			<h4><a href="mailto:10592173@uvu.edu">10592173@uvu.edu</a></h4>
+		</footer>
+</div>
+ 
+</body>
+<!-- InstanceEnd --></html>
